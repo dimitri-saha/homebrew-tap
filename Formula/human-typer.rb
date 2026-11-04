@@ -36,7 +36,7 @@ class HumanTyper < Formula
               echo "Installed $dir/Human Typer.app"; break
             fi
           done
-          [[ "${2:-}" == "--no-claude" ]] || "$PY" "$CODE/mcp_server.py" --install-claude ;;
+          [[ "${2:-}" == "--no-claude" ]] || HT_PYTHON="$PY" "$PY" "$CODE/mcp_server.py" --install-claude ;;
         connector) shift; exec "$PY" "$CODE/mcp_server.py" "$@" ;;
         check-update) exec "$PY" -c "import sys; sys.path.insert(0, '$CODE'); import update; update.check(force=True)" ;;
         ""|app) exec "$PY" "$CODE/app.py" ;;

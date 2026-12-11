@@ -1,8 +1,8 @@
 class HumanTyper < Formula
   desc "Types text like a person: uneven rhythm, typos that get fixed, pauses"
   homepage "https://github.com/dimitri-saha/human-typer"
-  url "https://github.com/dimitri-saha/human-typer/releases/download/v1.5.1/human-typer-1.5.1.tar.gz"
-  sha256 "84b30ec00ac51e2b0c6c6b458135a0fdd553ae7f7ffdb87d266b6ca18600addc"
+  url "https://github.com/dimitri-saha/human-typer/releases/download/v1.5.2/human-typer-1.5.2.tar.gz"
+  sha256 "49ec7c99e60c910d6cc38da31aaf95987a30450594e93da59b0cc60730887cfd"
 
   depends_on :macos
   # 3.14, not the newest Python: its packages all ship ready-built wheels.
